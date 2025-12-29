@@ -1,0 +1,11 @@
+# Build intermediates
+*.obj
+*.ilk
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Python
+__pycache__/
+*.pyc
